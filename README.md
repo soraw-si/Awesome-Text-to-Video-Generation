@@ -42,6 +42,10 @@ In this survey, We have conducted a comprehensive exploration of existing works 
   Team: Nanjing University, Tencent. <br>
   *Guozhen Zhang, Yuhan Zhu, Yutao Cui, Xiaotong Zhao, Kai Ma, Limin Wang* <br>
   SCIS, 2026 [[Paper](https://link.springer.com/article/10.1007/s11432-025-4920-3)], arXiv, 2025.01 [[arXiv](https://arxiv.org/abs/2501.03699)], [[Code](https://github.com/MCG-NJU/MoG-VFI)], [[Home Page](https://mcg-nju.github.io/MoG_Web/)] <br>
+- **Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search** `Inference-Time Alignment` <br>
+  Team: The University of Tokyo, Google DeepMind. <br>
+  *Yuta Oshima, Masahiro Suzuki, Yutaka Matsuo, Hiroki Furuta* <br>
+  NeurIPS, 2025 [[Paper](https://openreview.net/forum?id=c9EAmyYPOv)], arXiv, 2025.01 [[arXiv](https://arxiv.org/abs/2501.19252)], [[Code](https://github.com/shim0114/T2V-Diffusion-Search)], [[Home Page](https://sites.google.com/view/t2v-dlbs)] <br>
 
 - **Identity-Preserving Text-to-Video Generation by Frequency Decomposition**<br>
   Team: Peking University, Peng Cheng Laboratory. <br>
